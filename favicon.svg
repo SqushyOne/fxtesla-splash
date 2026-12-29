@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><rect x="1" y="1" width="30" height="30" fill="#2C3747" stroke="#E0BC6B" stroke-width="2"/><path fill="#F4F6F8" d="M4 12H10.46V13.92H6.57V15.29H9.91V17.13H6.57V20H4ZM19.93 20H16.81L15.34 17.51H15.29L13.82 20H10.94L13.79 15.77L11.21 12H14.32L15.52 14.05H15.57L16.79 12H19.66L17.07 15.78ZM25.39 14.05V20H22.82V14.05H20.19V12H28V14.05Z"/></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="FXT favicon">
+  <title>FXT favicon</title>
+  <rect x="3" y="3" width="122" height="122" rx="22" fill="#2C3747" stroke="#E0BC6B" stroke-width="4"/>
+  <polygon points="12.00,46.85 42.02,46.85 42.02,53.48 19.47,53.48 19.47,60.40 39.24,60.40 34.94,66.91 19.47,66.91 19.47,81.15 12.00,81.15" fill="#F4F6F8"/>
+  <polygon points="45.85,46.85 55.08,46.85 81.53,81.15 72.24,81.15 63.03,69.18 53.78,81.15 44.58,81.15 58.62,63.37" fill="#F4F6F8"/>
+  <polygon points="72.19,46.85 80.68,46.85 68.99,61.61 64.83,56.18" fill="#E0BC6B"/>
+  <polygon points="84.62,46.85 116.00,46.85 116.00,53.48 104.12,53.48 104.12,81.15 96.55,81.15 96.55,53.48 84.62,53.48" fill="#F4F6F8"/>
+</svg>
